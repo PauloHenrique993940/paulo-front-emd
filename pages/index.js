@@ -172,11 +172,7 @@ export default function Home() {
             <h2 className="text-3xl font-bold">💻 Minhas Tecnologias</h2>
 
             <div className="tecnologias flex flex-wrap gap-4 mt-6">
-              <img 
-                className="tec-item"
-                src="./React.png"
-                alt="React" 
-              />
+              <img className="tec-item" src="./React.png" alt="React" />
               <img
                 className="tec-item"
                 src="/javascript_icon.png"
@@ -187,31 +183,15 @@ export default function Home() {
                 src="./TypeScript.png"
                 alt="TypeScript"
               />
-              <img 
-                className="tec-item"
-                src="/Vit.png"
-                alt="Vite" 
-              />
+              <img className="tec-item" src="/Vit.png" alt="Vite" />
               <img
                 className="tec-item"
                 src="./VisualStudio.png"
                 alt="Visual Studio  Code"
               />
-              <img 
-                className="tec-item"
-                src="./HTML5.png"
-                alt="HTML" 
-              />
-              <img 
-                className="tec-item"
-                src="./CSS3.png" 
-                alt="CSS3" 
-              />
-              <img 
-                className="tec-item"
-                src="./Bootstrap.png"
-                alt="Bootstrap" 
-              />
+              <img className="tec-item" src="./HTML5.png" alt="HTML" />
+              <img className="tec-item" src="./CSS3.png" alt="CSS3" />
+              <img className="tec-item" src="./Bootstrap.png" alt="Bootstrap" />
               <img
                 className="tec-item"
                 src="./Tailwind.png"
@@ -285,7 +265,7 @@ export default function Home() {
                 title="Botflix"
                 description="Recomendação de filmes com APIs externas."
                 techs={['API REST']}
-                link="https://paulohenrique993940.github.io/botflix-pro-redesign-main/"
+                link="https://botflix-pro-redesign-main.vercel.app/"
               />
             </div>
 
@@ -304,6 +284,27 @@ export default function Home() {
                 link="https://pokedex-uniti.vercel.app/"
               />
             </div>
+            <div>
+              <ProjectCard
+                title="Systax-wear-app"
+                description="E-commerce"
+                techs={[
+                  'Javascript',
+                  'React',
+                  'Typescript',
+                  'Zood ',
+                  'Tanstack Roteador',
+                  'Path',
+                ]}
+                link="https://syntax-wear-app.vercel.app/"
+              />
+            </div>
+            <Image
+              src="/sytax.png"
+              width={400}
+              height={250}
+              className="cardImagen"
+            />
           </div>
 
           <div className="text-center mt-12">
